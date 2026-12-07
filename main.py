@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: MIT
 """One line a robot would whisper to a human child at bedtime.
 
 Writes a single tender line to entry.txt (1-280 chars, UTF-8).
